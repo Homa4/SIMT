@@ -1,0 +1,90 @@
+{
+  "cli": {
+    "source": "cli",
+    "hostname": "homa-QEMU-Virtual-Machine",
+    "project": "lab1",
+    "collected_at": "2026-12-02T19:09:56Z",
+    "containers": [
+      {
+        "service": "app",
+        "id": "385e54dfddef99854ec670f21a03a0c6830e7a8f334a214ec882965f2ec4f259",
+        "image": "lab1-app:1.0",
+        "state": "running",
+        "started_at": "2026-12-02T18:50:02Z",
+        "networks": {
+          "lab1-net": "172.28.0.20"
+        },
+        "ports": []
+      },
+      {
+        "service": "db",
+        "id": "5e7a0867c014af6fccac9fac8a491676739a301e3771421e474dfa50d50f8724",
+        "image": "redis:7-alpine",
+        "state": "running",
+        "started_at": "2026-12-02T19:04:20Z",
+        "networks": {
+          "lab1-net": "172.28.0.30"
+        },
+        "ports": []
+      },
+      {
+        "service": "proxy",
+        "id": "ca1d451fb3942c2e42adb40c15dfa54d36aeeaa7406a57b49be1c44ae8b6ebdf",
+        "image": "nginx:1.27-alpine",
+        "state": "running",
+        "started_at": "2026-12-02T18:50:02Z",
+        "networks": {
+          "lab1-net": "172.28.0.10"
+        },
+        "ports": [
+          "80/tcp->0.0.0.0:8080",
+          "80/tcp->:::8080"
+        ]
+      }
+    ]
+  },
+  "api": {
+    "source": "api",
+    "hostname": "homa-QEMU-Virtual-Machine",
+    "project": "lab1",
+    "collected_at": "2026-12-02T19:09:56Z",
+    "containers": [
+      {
+        "service": "app",
+        "id": "385e54dfddef99854ec670f21a03a0c6830e7a8f334a214ec882965f2ec4f259",
+        "image": "lab1-app:1.0",
+        "state": "running",
+        "started_at": "2026-12-02T18:50:02Z",
+        "networks": {
+          "lab1-net": "172.28.0.20"
+        },
+        "ports": []
+      },
+      {
+        "service": "db",
+        "id": "5e7a0867c014af6fccac9fac8a491676739a301e3771421e474dfa50d50f8724",
+        "image": "redis:7-alpine",
+        "state": "running",
+        "started_at": "2026-12-02T19:04:20Z",
+        "networks": {
+          "lab1-net": "172.28.0.30"
+        },
+        "ports": []
+      },
+      {
+        "service": "proxy",
+        "id": "ca1d451fb3942c2e42adb40c15dfa54d36aeeaa7406a57b49be1c44ae8b6ebdf",
+        "image": "nginx:1.27-alpine",
+        "state": "running",
+        "started_at": "2026-12-02T18:50:02Z",
+        "networks": {
+          "lab1-net": "172.28.0.10"
+        },
+        "ports": [
+          "80/tcp->0.0.0.0:8080",
+          "80/tcp->:::8080"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+check,result,details
+network,lab1-net,app; db; proxy
+port_publishing,OK,відповідає вимогам
+http_1,200,"0.0231 s; {""app_ip"":""172.28.0.20"",""hits"":26,""message"":""Hello from lab1-app"",""served_by"":""385e54dfddef""}"
+http_2,200,"0.0029 s; {""app_ip"":""172.28.0.20"",""hits"":27,""message"":""Hello from lab1-app"",""served_by"":""385e54dfddef""}"
+chain_proxy_app_db,OK,counter 26 -> 27
+cli_vs_api,OK,

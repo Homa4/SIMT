@@ -1,0 +1,6 @@
+timestamp,app,db,proxy,http_status,elapsed_s,error
+2026-12-02T19:11:15Z,running,running,running,200,0.035,
+2026-12-02T19:11:25Z,running,exited,running,ERR,,ReadTimeout
+2026-12-02T19:11:40Z,running,exited,running,200,2.5412,
+2026-12-02T19:11:52Z,running,running,running,200,0.027,
+2026-12-02T19:12:03Z,running,running,running,200,0.0268,
